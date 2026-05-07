@@ -1,0 +1,30 @@
+{% load static %}
+
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Sistema Escolar</title>
+    <link rel="stylesheet" href="{% static 'alunos/css/estilo.css' %}">
+</head>
+
+<body>
+
+    <header>
+        <img src="{% static 'alunos/img/logo.png' %}" alt="Logo">
+    </header>
+
+    <nav>
+        <a href="{% url 'home' %}">Início</a>
+        <a href="{% url 'aluno:lista' %}">Lista de Alunos</a>
+    </nav>
+
+    {% block content %}
+    {% endblock %}
+
+    <footer>
+        <p>&copy; 2026 - Sistema Escolar. Todos os direitos reservados.</p>
+    </footer>
+
+</body>
+</html>

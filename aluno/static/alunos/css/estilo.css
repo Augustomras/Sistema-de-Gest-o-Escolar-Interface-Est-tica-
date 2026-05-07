@@ -1,0 +1,32 @@
+body {
+    font-family: Arial;
+    background: #f4f4f4;
+    color: #222;
+    margin: 20px;
+}
+
+h1 {
+    color: #008000;
+}
+
+table {
+    border-collapse: collapse;
+    width: 100%;
+    background: white;
+}
+
+td {
+    border: 1px solid #ccc;
+    padding: 10px;
+}
+
+a {
+    text-decoration: none;
+    color: white;
+    background: #008000;
+    padding: 5px 10px;
+}
+
+img {
+    width: 120px;
+}

@@ -1,0 +1,28 @@
+{% extends 'base.html' %}
+
+{% block content %}
+
+<h1>Lista de Alunos</h1>
+
+<a href="{% url 'aluno:novo' %}">Novo Aluno</a>
+
+
+<table border="1">
+
+    <tr>
+        <td>João Silva</td>
+        <td>
+            <a href="{% url 'aluno:detalhe' %}">Ver</a>
+        </td>
+    </tr>
+
+    <tr>
+        <td>Maria Souza</td>
+        <td>
+            <a href="{% url 'aluno:detalhe' %}">Ver</a>
+        </td>
+    </tr>
+
+</table>
+
+{% endblock %}
